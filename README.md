@@ -1,4 +1,4 @@
-# 🌍 Foreign Language School / Škola stranih jezika
+# Foreign Language School / Škola stranih jezika
 
 **[English](#english) · [Srpski](#srpski)**
 
