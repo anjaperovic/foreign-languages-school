@@ -1,0 +1,96 @@
+/* --- HERO BANNER STILOVI --- */
+.hero-banner {
+    position: relative;
+    width: 100%;
+    height: 320px;
+    background-image: url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1600&q=80');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, rgba(44, 62, 80, 0.95) 0%, rgba(30, 41, 59, 0.7) 100%);
+    z-index: 1;
+}
+
+.hero-text-container {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    color: #ffffff;
+    padding: 0 20px;
+}
+
+.hero-title {
+    font-size: 3rem !important;
+    font-weight: 900 !important;
+    margin-bottom: 12px !important;
+    letter-spacing: -0.5px;
+    text-shadow: 0 2px 10px rgba(0,0,0,0.2);
+}
+
+.hero-subtitle {
+    font-size: 1.2rem !important;
+    font-weight: 400 !important;
+    max-width: 650px;
+    margin: 0 auto !important;
+    opacity: 0.9;
+}
+
+/* --- RE-STILIZACIJA FILTERA KAO FLOATING BOX --- */
+.filter-sidebar {
+    width: 280px;
+    padding: 24px;
+    border-radius: 16px;
+    border: 1px solid #e2e8f0;
+    background-color: #ffffff !important;
+    height: fit-content;
+    position: sticky;
+    top: 24px;
+    flex-shrink: 0;
+}
+
+/* --- MODIFIKACIJA KARTICA --- */
+.arrangement-card {
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03) !important;
+    background-color: #ffffff !important;
+    border-radius: 16px !important;
+}
+
+.arrangement-card-title {
+    font-size: 1.25rem !important;
+    font-weight: 800 !important;
+    color: #1e293b !important;
+    margin-bottom: 8px !important;
+}
+
+.MuiButton-contained.details-button {
+    border-radius: 8px !important;
+    font-weight: 600 !important;
+    text-transform: none !important;
+    font-size: 0.95rem !important;
+}
+
+/* Responsivnost za manje ekrane */
+@media (max-width: 900px) {
+    .filter-sidebar {
+        width: 100%;
+        position: relative;
+        top: 0;
+    }
+    .hero-title {
+        font-size: 2rem !important;
+    }
+    .hero-banner {
+        height: 240px;
+    }
+}

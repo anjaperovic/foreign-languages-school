@@ -1,0 +1,310 @@
+:root {
+    --primary: #ff5722;          
+    --secondary: #1e3a8a;        
+    --soft-orange-bg: #fffaf0;   
+    --background: #f4f6f8;       
+    --card-bg: #ffffff;
+    --text-dark: #333333;
+    --text-light: #555555;
+    --shadow-light: 0 4px 12px rgba(0, 0, 0, 0.1);
+    --shadow-hover: 0 8px 18px rgba(0, 0, 0, 0.15);
+    --shadow-primary: 0 6px 15px rgba(255, 87, 34, 0.4); 
+}
+
+/* --- GLAVNI ELEMENTI STRANICE --- */
+.arrangement-detail-page {
+    background: linear-gradient(to bottom right, var(--soft-orange-bg), var(--background)); 
+    padding: 20px;
+    min-height: 100vh;
+    font-family: 'Inter', sans-serif;
+}
+
+.detail-card {
+    background-color: var(--card-bg);
+    border-radius: 12px;
+    box-shadow: var(--shadow-light);
+    overflow: hidden;
+    max-width: 1200px;
+    margin: 0 auto;
+    transition: box-shadow 0.3s ease;
+}
+
+.detail-card:hover {
+    box-shadow: var(--shadow-hover);
+}
+
+/* --- HERO SLIKA / HEADER --- */
+.detail-header {
+    width: 100%;
+    height: 400px; 
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    display: flex;
+    align-items: flex-end; 
+    transition: transform 0.5s ease;
+}
+
+.header-overlay {
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.7) 0%, rgba(0, 0, 0, 0) 100%);
+    width: 100%;
+    padding: 20px 30px;
+    color: white;
+}
+
+.arrangement-title {
+    font-size: 2.5em;
+    font-weight: 700;
+    color: white; 
+    margin: 0;
+}
+
+.arrangement-subtitle {
+    font-size: 1.2em;
+    color: #ffb74d; 
+    margin: 5px 0 0 0;
+    font-weight: 500;
+}
+
+/* --- GLAVNI SADRŽAJ --- */
+.detail-main-content {
+    display: flex;
+    flex-direction: column;
+    padding: 30px;
+}
+
+.detail-info {
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+.detail-description {
+    flex: 3;
+    min-width: 0; 
+}
+
+.detail-description h3, .detail-features h4 {
+    color: var(--secondary);
+    font-weight: 600;
+    margin-top: 0;
+    margin-bottom: 15px;
+    border-left: 4px solid var(--primary);
+    padding-left: 10px;
+}
+
+.description-text {
+    line-height: 1.8;
+    color: var(--text-light);
+    margin-bottom: 25px;
+}
+
+/* --- LISTA POGODNOSTI (Jedna ispod druge) --- */
+.detail-features ul {
+    list-style: none;
+    padding-left: 0;
+    margin-top: 15px;
+}
+
+.detail-features li {
+    display: block; 
+    background-color: #f0f8ff;
+    padding: 12px 15px;
+    margin-bottom: 8px; 
+    border-radius: 6px;
+    font-size: 0.95em;
+    color: var(--text-dark);
+    border-left: 4px solid var(--primary); 
+}
+
+/* --- INFO BEDŽEVI --- */
+.info-badge-list {
+    display: grid; 
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); 
+    gap: 15px; 
+    margin-bottom: 30px;
+}
+
+.info-badge {
+    background-color: #ffe0b2; 
+    color: var(--text-dark);
+    border: 1px solid var(--primary); 
+    padding: 12px 15px; 
+    border-radius: 8px; 
+    font-size: 0.95em;
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    font-weight: 500;
+}
+
+.info-badge .badge-label {
+    font-weight: 600; 
+    margin-right: 10px;
+    color: var(--secondary); 
+}
+
+.info-badge .badge-value { 
+    font-weight: 800; 
+    color: var(--primary); 
+    font-size: 1.1em;
+}
+
+.capacity {
+    background-color: #e3f2fd; 
+    border: 1px solid var(--secondary); 
+}
+
+/* --- SIDEBAR I CENA DESNO --- */
+.detail-sidebar {
+    flex: 1;
+    min-width: 280px;
+}
+
+.price-box {
+    background: linear-gradient(135deg, var(--secondary) 0%, #1a4d9c 100%); 
+    color: white;
+    padding: 30px 20px; 
+    border-radius: 10px;
+    text-align: center;
+    margin-bottom: 25px;
+    box-shadow: var(--shadow-primary); 
+    position: relative; 
+    overflow: hidden;
+}
+
+.from-text {
+    font-size: 1em;
+    display: block;
+    margin-bottom: 10px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.price-value {
+    font-size: 3.5em; 
+    font-weight: 900; 
+    margin: 10px 0 20px;
+    text-shadow: 0 2px 5px rgba(0, 0, 0, 0.2); 
+}
+
+/* --- PULSIRAJUĆE DUGME ZA REZERVACIJU --- */
+.reserve-button {
+    background: linear-gradient(90deg, #ff8a00 0%, var(--primary) 100%); 
+    box-shadow: 0 4px 15px rgba(255, 87, 34, 0.6); 
+    padding: 15px 25px; 
+    border: none;
+    border-radius: 50px; 
+    font-size: 1.2em; 
+    font-weight: 700;
+    cursor: pointer;
+    width: 100%;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: white;
+    animation: pulse 2s infinite; 
+}
+
+.reserve-button:hover {
+    background: linear-gradient(90deg, var(--primary) 0%, #ff8a00 100%); 
+    transform: scale(1.03) translateY(-1px); 
+    box-shadow: 0 6px 20px rgba(255, 87, 34, 0.8);
+    animation: none; 
+}
+
+.reserve-button:disabled {
+    background: #bdc3c7;
+    box-shadow: none;
+    cursor: not-allowed;
+    animation: none;
+}
+
+@keyframes pulse {
+    0% { box-shadow: 0 0 0 0 rgba(255, 87, 34, 0.4); }
+    70% { box-shadow: 0 0 0 10px rgba(255, 87, 34, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(255, 87, 34, 0); }
+}
+
+/* Poruke o statusu rezervacije */
+.reservation-success, .reservation-info-success {
+    background-color: #4caf50;
+    color: white;
+    padding: 10px;
+    border-radius: 6px;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.reservation-error {
+    background-color: #f44336;
+    color: white;
+    padding: 10px;
+    border-radius: 6px;
+    margin-bottom: 15px;
+    font-weight: 500;
+    font-size: 0.9em;
+}
+
+.reservation-error-box {
+    background-color: #fef2f2; /* Nežna crvena pozadina */
+    border: 1px solid #fca5a5; /* Crveni okvir */
+    color: #991b1b;            /* Tamno crveni tekst koji je maksimalno čitljiv */
+    padding: 12px 14px;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    font-weight: 600;          /* Podebljan tekst da odmah skrene pažnju */
+    margin-top: 15px;
+    margin-bottom: 15px;
+    line-height: 1.4;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    box-shadow: 0 2px 4px rgba(239, 68, 68, 0.05);
+}
+
+.sidebar-note {
+    font-size: 0.85em;
+    margin-top: 15px;
+    opacity: 0.9;
+}
+
+/* --- DUGME NAZAD --- */
+.back-button {
+    width: auto;
+    margin: 10px 0 20px 0;
+    padding: 10px 25px; 
+    font-size: 1em;
+    display: inline-flex;
+    align-items: center;
+    background-color: #333;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    box-shadow: var(--shadow-light);
+    text-transform: uppercase;
+}
+
+.back-button:hover {
+    background-color: var(--text-dark);
+}
+
+/* --- RESPONSIVNOST --- */
+@media (max-width: 1024px) {
+    .detail-info { flex-direction: column; }
+    .detail-sidebar { min-width: 100%; order: -1; }
+    .detail-header { height: 300px; }
+    .arrangement-title { font-size: 2em; }
+}
+
+@media (max-width: 600px) {
+    .arrangement-detail-page { padding: 10px; }
+    .detail-main-content { padding: 20px 15px; }
+    .header-overlay { padding: 15px; }
+}

@@ -1,0 +1,21 @@
+/* --- JEZIK DETALJI PAGE UNAPREĐENJA --- */
+
+.jezik-detalji-container .arrangement-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid #e2e8f0;
+}
+
+/* Blagi efekat podizanja kartice kada pređeš mišem */
+.jezik-detalji-container .arrangement-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 20px -5px rgba(0, 0, 0, 0.1), 0 8px 8px -5px rgba(0, 0, 0, 0.04);
+}
+
+/* Sređivanje selektora unutar kartice da se lepše uklopi */
+.jezik-detalji-container .MuiOutlinedInput-root {
+    transition: all 0.2s ease;
+}
+
+.jezik-detalji-container .MuiOutlinedInput-root.Mui-focused .MuiOutlinedInput-notchedOutline {
+    border-color: #2563eb !important;
+}

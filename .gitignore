@@ -1,0 +1,30 @@
+# ---------- Backend (Maven / Java) ----------
+backend/target/
+backend/nbactions.xml
+backend/nb-configuration.xml
+*.class
+*.jar
+*.log
+
+# ---------- Frontend (React) ----------
+frontend/node_modules/
+frontend/build/
+frontend/coverage/
+frontend/.env.local
+frontend/.env.*.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ---------- Secrets ----------
+.env
+*.env
+application-local.properties
+
+# ---------- IDE / OS ----------
+.idea/
+.vscode/
+*.iml
+nbproject/
+.DS_Store
+Thumbs.db
